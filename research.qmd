@@ -98,7 +98,9 @@ build_card <- function(item) {
     tags$div(class = "content")
   )
 
-  tags$div(class = "pub-card", `data-key` = key, ttl_node, meta, actions, toggle_panel, payloads)
+  first_author <- isTRUE(as.logical(item$first_author %||% FALSE))
+
+  tags$div(class = "pub-card", `data-key` = key, `data-first-author` = tolower(first_author), ttl_node, meta, actions, toggle_panel, payloads)
 }
 
 ```
@@ -119,6 +121,11 @@ build_card <- function(item) {
 .copy-btn { position: absolute; top: 6px; right: 6px; border: 1px solid #ddd; background: #fff; font-size: 0.85rem; padding: 4px 8px; border-radius: 6px; cursor: pointer; }
 .copy-toast { position: absolute; top: 6px; right: 70px; font-size: 0.8rem; background: #333; color: #fff; padding: 3px 7px; border-radius: 6px; display: none; }
   .payload-abstract { display: none; }
+.pub-filter { margin: 16px 0 4px; font-size: 0.95rem; }
+.pub-filter label { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.pub-filter input { cursor: pointer; }
+.only-first-author .pub-card[data-first-author="false"] { display: none; }
+.year-group.is-empty { display: none; }
 ```
 
 ```{=html}
@@ -154,6 +161,17 @@ build_card <- function(item) {
     navigator.clipboard.writeText(textToCopy).then(() => { const toast = area.querySelector('.copy-toast'); toast.style.display = 'inline-block'; setTimeout(() => { toast.style.display = 'none'; }, 1200); }).catch(() => { const ta = document.createElement('textarea'); ta.value = textToCopy; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta); });
   }, false);
 
+  document.addEventListener('change', function(evt) {
+    const cb = evt.target.closest('#first-author-only'); if (!cb) return;
+    const list = document.querySelector('.pub-list'); if (!list) return;
+    list.classList.toggle('only-first-author', cb.checked);
+    // Hide year headings that have no visible publications left
+    list.querySelectorAll('.year-group').forEach(function(group) {
+      const visible = !cb.checked || group.querySelector('.pub-card[data-first-author="true"]');
+      group.classList.toggle('is-empty', !visible);
+    });
+  }, false);
+
 })();
 </script>
 ```
@@ -170,7 +188,8 @@ rows <- tibble(
   link = map_chr(data, ~ as.character(.x$link %||% NA_character_)),
   abstract = map_chr(data, ~ as.character(.x$abstract %||% "")),
   preprint = map_chr(data, ~ as.character(.x$preprint %||% NA_character_)),
-  materials = map_chr(data, ~ as.character(.x$materials %||% NA_character_))
+  materials = map_chr(data, ~ as.character(.x$materials %||% NA_character_)),
+  first_author = map_lgl(data, ~ isTRUE(.x$first_author))
 )
 
 years <- rows |>
@@ -188,5 +207,13 @@ groups <- lapply(years, function(y) {
   )
 })
 
-browsable(tags$div(groups))
+filter_box <- tags$div(
+  class = "pub-filter",
+  tags$label(
+    tags$input(type = "checkbox", id = "first-author-only"),
+    "Show only first-author publications"
+  )
+)
+
+browsable(tags$div(filter_box, tags$div(class = "pub-list", groups)))
 ```

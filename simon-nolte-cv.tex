@@ -1,0 +1,303 @@
+%% =====================================================================
+%%  Curriculum Vitae — Simon Nolte
+%%  Plain academic layout. Compile with pdfLaTeX (or XeLaTeX/LuaLaTeX):
+%%      pdflatex cv.tex
+%% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+%% ---------------------------------------------------------------------
+%%  Packages and page setup
+%% ---------------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sc]{mathpazo}          % Palatino text and math
+\linespread{1.05}
+\usepackage[a4paper,margin=25mm,top=22mm,bottom=22mm]{geometry}
+\usepackage{microtype}
+\usepackage{eurosym}               % \euro
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}                  % long DOIs and URLs may break
+\urlstyle{same}
+
+\pagestyle{plain}                  % centred page numbers
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+%% ---------------------------------------------------------------------
+%%  Personal data — edit here
+%% ---------------------------------------------------------------------
+\newcommand{\cvname}{Simon Nolte}
+\newcommand{\cvemail}{snolte@dshs-koeln.de}
+\newcommand{\cvweb}{www.snolte.com}
+\newcommand{\cvgithub}{smnnlt}
+\hypersetup{pdftitle={Curriculum Vitae -- \cvname}, pdfauthor={\cvname}}
+
+%% ---------------------------------------------------------------------
+%%  Building blocks
+%% ---------------------------------------------------------------------
+% Section headings: bold small caps with a thin rule underneath
+\titleformat{\section}{\large\scshape}{}{0pt}{}[\vspace{-0.6ex}\titlerule]
+\titlespacing*{\section}{0pt}{3.2ex plus 0.5ex minus 0.3ex}{1.4ex}
+
+% Sub-headings inside a section (e.g. publication types)
+\newcommand{\cvsub}[1]{\par\vspace{1.4ex}{\itshape #1}\par\vspace{0.8ex}}
+
+% Dated entries: date in a left column, details on the right
+\newlist{cvlist}{description}{1}
+\setlist[cvlist]{leftmargin=27mm,labelwidth=24mm,labelsep=3mm,
+  align=left,font=\normalfont,itemsep=1.1ex,topsep=0pt,parsep=0pt,
+  before=\raggedright}
+
+% Bibliography-style entries with a hanging indent
+\newenvironment{publist}
+  {\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}
+    \setlength{\itemsep}{1.1ex}\setlength{\topsep}{0pt}\setlength{\parsep}{0pt}}
+   \raggedright}
+  {\end{list}}
+
+\newcommand{\me}{Nolte,~S.}                       % own name in author lists
+\newcommand{\doi}[1]{\url{https://doi.org/#1}}
+\newcommand{\materials}[1]{\mbox{[\href{#1}{Data \& code}]}}
+\newcommand{\note}[1]{\mbox{[#1]}}
+\newcommand{\sportrxiv}{SportR\(\chi\)iv}
+
+%% =====================================================================
+\begin{document}
+
+%% ---------------------------------------------------------------------
+%%  Header
+%% ---------------------------------------------------------------------
+{\centering
+  {\fontsize{24}{28}\selectfont\scshape \cvname\par}
+  \vspace{2.2ex}
+}
+\begin{minipage}[t]{0.55\linewidth}
+  Institute of Exercise Training and Sport Informatics\\
+  German Sport University Cologne\\
+  Cologne, Germany
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}
+  \raggedleft
+  \href{mailto:\cvemail}{\cvemail}\\
+  \href{https://\cvweb}{\cvweb}\\
+  \href{https://github.com/\cvgithub}{GitHub: \cvgithub}\\
+  \href{https://orcid.org/0000-0003-1643-1860}{Orcid: 0000-0003-1643-1860}
+\end{minipage}
+
+%% ---------------------------------------------------------------------
+\section{Research Interests}
+Reproducibility and data availability in sports science; meta-research; 
+research methodology; effect-size calculation and meta-analysis; 
+applied statistics in sports and exercise science.
+
+%% ---------------------------------------------------------------------
+\section{Academic Positions}
+\begin{cvlist}
+  \item[2025--present] \textbf{Research Associate}, Institute of Exercise Training and
+    Sport Informatics, German Sport University Cologne.\\
+    Leading research projects in meta-science and applied statistics.
+  \item[2021--present] \textbf{Lecturer}, German Sport University Cologne.
+  \item[2020--2024] \textbf{Research Assistant}, Institute of Movement and Neurosciences,
+    German Sport University Cologne.\\
+    Processing and analyzing physiological and biomechanical data for scientific publications.
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Education}
+\begin{cvlist}
+  \item[2025--present] \textbf{PhD}, Sport Science, German Sport University Cologne.\\
+    Topic: \textit{Reproducibility in Sports Science}.
+  \item[2022--2024] \textbf{M.Sc.}\ Performance, Training, and Coaching in Elite Sports,
+    German Sport University Cologne.\\
+    Final grade 1.2 (very good); thesis 1.0.
+  \item[2018--2022] \textbf{B.Sc.}\ Sport and Performance, German Sport University Cologne.\\
+    Final grade 1.2 (very good); thesis 1.0.
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Publications}
+
+\cvsub{Peer-Reviewed Journal Articles}
+\begin{publist}
+  \item \me, Murphy, J., Mesquida, C., Memmert, D., \& Rein, R. (2026).
+    Computational reproducibility in sports science: A registered report reanalysing
+    private raw data. \textit{Journal of Sports Sciences}.
+    \note{Registered Report, Stage~1 in-principle acceptance}.
+    \doi{10.17605/OSF.IO/VCWP8} \materials{https://github.com/orgs/comprep-sport/}
+
+  \item \me, Memmert, D., \& Rein, R. (2026). Data and code availability in sports
+    science: A registered report. \textit{Peer Community In Registered Reports}.
+    \note{Registered Report, Stage~1 in-principle acceptance}.
+    \doi{10.17605/OSF.IO/DQKA6} \materials{https://doi.org/10.5281/zenodo.22096682}
+
+  \item \me, Siepe, T., Murphy, J., Quittmann, O.\,J., Memmert, D., \& Rein, R. (2026).
+    Effect size calculation procedures in exercise intervention meta-analyses: A scoping
+    review. \textit{Sports Medicine}. Advance online publication.
+    \doi{10.1007/s40279-026-02549-7} \materials{https://doi.org/10.5281/zenodo.19350870}
+
+  \item Severin, J., \me, Abel, T., \& Schapschröer, M. (2026). Beyond the growth spurt:
+    Maturity offset, test performance, and squad attainment in youth track and field
+    jumpers. \textit{International Journal of Sports Science \& Coaching}. Advance online
+    publication. \doi{10.1177/17479541261476571}
+    \materials{https://doi.org/10.5281/zenodo.18886568}
+
+  \item Sondermann, Y.\,M., Quittmann, O.\,J., \me, Fuchs, M., Gehlert, G., Foitschik, T.,
+    \& Abel, T. (2026). Sampling matters: The interplay of physiological parameters and
+    performance over 1, 2 and 3\,km in well-trained male endurance runners and sprinters.
+    \textit{Frontiers in Physiology, 17}, 1912310. \doi{10.3389/fphys.2026.1912310}
+    \materials{https://github.com/yannickmaxschwarz/SimProRun}
+
+  \item Severin, J., \me, Abel, T., \& Schapschröer, M. (2026). Beyond chronological age:
+    Maturity offset is positively associated with performance in throwing-related tests
+    in youth track and field throwing athletes. \textit{Frontiers in Sports and Active
+    Living, 8}, 1765224. \doi{10.3389/fspor.2026.1765224}
+    \materials{https://doi.org/10.5281/zenodo.17591244}
+
+  \item \me{} (2026). c3dr: An R package to read and write C3D motion capture files.
+    \textit{Journal of Open Source Software, 11}(118), 9951. \doi{10.21105/joss.09951}
+    \materials{https://github.com/ropensci/c3dr/}
+
+  \item Quittmann, O.\,J., Birk, C., Göll, F., \me, \& Abel, T. (2025). Biomechanics of
+    elite handcyclists are highly individual---a case series on kinetics, kinematics, and
+    muscular activity. \textit{Frontiers in Sports and Active Living, 7}, 1581301.
+    \doi{10.3389/fspor.2025.1581301} \materials{https://github.com/smnnlt/push-pull-public}
+
+  \item \me, Rein, R., \& Quittmann, O.\,J. (2023). Data processing strategies to determine
+    maximum oxygen uptake: A systematic scoping review and experimental comparison with
+    guidelines for reporting. \textit{Sports Medicine, 53}(12), 2463--2475.
+    \doi{10.1007/s40279-023-01903-3} \materials{https://github.com/smnnlt/vo2max-processing}
+
+  \item \me{} (2023). spiro: An R package for analyzing data from cardiopulmonary exercise
+    testing. \textit{Journal of Open Source Software, 8}(81), 5089.
+    \doi{10.21105/joss.05089} \materials{https://github.com/ropensci/spiro/}
+
+  \item Quittmann, O.\,J., Foitschik, T., Vafa, R., Freitag, F.\,J., Sparmann, N., \me,
+    \& Abel, T. (2023). Is maximal lactate accumulation rate promising for improving
+    5000-m prediction in running? \textit{International Journal of Sports Medicine,
+    44}(4), 268--279. \doi{10.1055/a-1958-3876}
+\end{publist}
+
+\cvsub{Letters and Commentaries}
+\begin{publist}
+  \item Rein, R., \me, \& Schofield, M. (2026). Comment on ``The practical value of
+    Bayesian inference in describing the epidemiology of sports injuries.''
+    \textit{Sports Medicine, 56}(8), 2067--2069. \doi{10.1007/s40279-026-02461-0}
+\end{publist}
+
+\cvsub{Preprints}
+\begin{publist}
+  \item \me, \& Quittmann, O.\,J. (2023). Positioning and power demands during cycling in
+    a sprint triathlon world championship. \textit{\sportrxiv}. \doi{10.51224/SRXIV.317}
+    \materials{https://github.com/smnnlt/trihamburg}
+
+  \item \me, Quittmann, O.\,J., \& Meden, V. (2022). Simulation of steady-state energy
+    metabolism in cycling and running. \textit{\sportrxiv}. \doi{10.51224/SRXIV.110}
+    \materials{https://github.com/smnnlt/suppl-metasim}
+
+  \item \me, Quittmann, O.\,J., \& Meden, V. (2022). The mathematical modeling of lactate
+    curves from graded incremental exercise tests. \textit{\sportrxiv}.
+    \doi{10.51224/SRXIV.136} \materials{https://osf.io/av6gm/}
+\end{publist}
+
+%% ---------------------------------------------------------------------
+\section{Software}
+\begin{cvlist}
+  \item[2025] \textbf{c3dr} --- R package to read and write C3D motion capture files,
+    built on the C++ library ezc3d. Part of rOpenSci.
+    \url{https://github.com/ropensci/c3dr}
+  \item[2022] \textbf{spiro} --- R package for importing and processing raw data from
+    cardiopulmonary exercise testing across different metabolic carts. Part of rOpenSci.
+    \url{https://github.com/ropensci/spiro}
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Conference Presentations}
+\begin{cvlist}
+  \item[2026] Paul Meehl Graduate School Symposium, Eindhoven (oral).
+  \item[2024] European Congress of Sport Science, Glasgow (oral).
+  \item[2023] German Exercise Science \& Training Conference, Cologne (oral).
+  \item[2023] European Congress of Sport Science, Paris (oral).
+  \item[2022] Summit of the Society for Transparency, Openness, and Replication in
+    Kinesiology, online (oral).
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Grants, Fellowships, and Awards}
+\begin{cvlist}
+  \item[2026] Internal teaching grant for concepts on the future of teaching,
+    German Sport University Cologne (\euro\,4,975.62).
+  \item[2025--present] PhD Scholarship, German Academic Scholarship Foundation
+    (\textit{Studienstiftung des deutschen Volkes}).
+  \item[2025] Internal Research Funding, German Sport University Cologne
+    (\euro\,7,190.20).
+  \item[2025] University funding for improvements in the quality of teaching
+    (\euro\,1,200.00).
+  \item[2024] Internal Research Funding, German Sport University Cologne
+    (\euro\,2,220.90).
+  \item[2023] Young Investigator Award, German Exercise Science \& Training Conference.
+  \item[2023] Student Award for Exceptional Engagement, German Sport University Cologne.
+  \item[2022] Teaching Award for Tutors, German Sport University Cologne.
+  \item[2018--2024] Germany Scholarship (\textit{Deutschlandstipendium}).
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Teaching}
+German Sport University Cologne
+\begin{cvlist}[topsep=0.8ex]
+  \item[Module lead] Data Analysis, Modeling, and Visualization in Sports.
+  \item[Lecturer] Advanced Statistics \& AI; Theory and Practice of Triathlon.
+  \item[Tutor] Introduction to Statistics (former).
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Professional Service}
+\begin{cvlist}
+  \item[Referee] \textit{European Journal of Applied Physiology};
+    \textit{International Journal of Sports Medicine};
+    \textit{Journal of Open Source Software};
+    \textit{Journal of Science and Medicine in Sport};
+    \textit{Journal of Sports Sciences};
+    \textit{PLOS One};
+    \textit{rOpenSci};
+    \textit{Sports Medicine -- Open}.
+  \item[Moderator] \sportrxiv{} preprint server (since 2023).
+  \item[Membership] Society for Transparency, Openness, and Replication in Kinesiology
+    (since 2022).
+\end{cvlist}
+
+\cvsub{University Service, German Sport University Cologne}
+\begin{cvlist}
+  \item[2023--present] Commission for Research and Transfer, member.
+  \item[2026] Appointment Committee for Professorship in Motor Skills, deputy member.
+  \item[2022--2024] Commission for Studies and Teaching, member.
+  \item[2022--2023] Special Commission for Resource Savings in Teaching, member.
+  \item[2023] Teaching Award Jury, member.
+  \item[2022--2024] Student Council, member (chair 2022--2023).
+\end{cvlist}
+
+\cvsub{Other Activities}
+\begin{cvlist}
+  \item[2017--2024] Coach, Schwimm- und Sportfreunde Bonn: triathlon junior group
+    (2017--2021), administration of sport vacation camps (2018--2024).
+  \item[2017--2018] Voluntary Social Year in Sports, Schwimm- und Sportfreunde Bonn.
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Skills}
+\begin{cvlist}
+  \item[Languages] German (native), English.
+  \item[Programming] R, C++, MATLAB, Python, PHP, Quarto, \LaTeX.
+  \item[Licences] Coaching License Level C: Triathlon (Elite Sports, Recreational Sports).
+\end{cvlist}
+
+%% ---------------------------------------------------------------------
+\section{Personal}
+Born 1998 in Cologne, Germany. Resident in Bonn, Germany.
+
+\vfill
+{\small\itshape Last updated: \today}
+
+\end{document}

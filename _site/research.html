@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Research – Simon Nolte</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -32,14 +38,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-0815c480559380816a4d1ea211a47e91.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cc63fce9873912f1bbbccf05079cc9ea.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-cc5e3c4564e6a35ead1008eca639be7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -73,19 +80,18 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Simon Nolte</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -129,6 +135,7 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -138,7 +145,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -177,6 +184,11 @@ ul.task-list li input[type="checkbox"] {
 .copy-btn { position: absolute; top: 6px; right: 6px; border: 1px solid #ddd; background: #fff; font-size: 0.85rem; padding: 4px 8px; border-radius: 6px; cursor: pointer; }
 .copy-toast { position: absolute; top: 6px; right: 70px; font-size: 0.8rem; background: #333; color: #fff; padding: 3px 7px; border-radius: 6px; display: none; }
   .payload-abstract { display: none; }
+.pub-filter { margin: 16px 0 4px; font-size: 0.95rem; }
+.pub-filter label { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.pub-filter input { cursor: pointer; }
+.only-first-author .pub-card[data-first-author="false"] { display: none; }
+.year-group.is-empty { display: none; }
 </style>
 </div>
 <script>
@@ -211,15 +223,58 @@ ul.task-list li input[type="checkbox"] {
     navigator.clipboard.writeText(textToCopy).then(() => { const toast = area.querySelector('.copy-toast'); toast.style.display = 'inline-block'; setTimeout(() => { toast.style.display = 'none'; }, 1200); }).catch(() => { const ta = document.createElement('textarea'); ta.value = textToCopy; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta); });
   }, false);
 
+  document.addEventListener('change', function(evt) {
+    const cb = evt.target.closest('#first-author-only'); if (!cb) return;
+    const list = document.querySelector('.pub-list'); if (!list) return;
+    list.classList.toggle('only-first-author', cb.checked);
+    // Hide year headings that have no visible publications left
+    list.querySelectorAll('.year-group').forEach(function(group) {
+      const visible = !cb.checked || group.querySelector('.pub-card[data-first-author="true"]');
+      group.classList.toggle('is-empty', !visible);
+    });
+  }, false);
+
 })();
 </script>
 <div class="cell">
 <div class="cell-output-display">
 <div>
+<div class="pub-filter">
+<label>
+<input type="checkbox" id="first-author-only">
+Show only first-author publications
+</label>
+</div>
+<div class="pub-list">
 <div class="year-group">
 <h2 class="year-title anchored" id="y-2026">2026</h2>
 <div>
-<div class="pub-card" data-key="Nolte2026a">
+<div class="pub-card" data-key="Nolte2026b" data-first-author="true">
+<div class="pub-title">
+<a href="https://doi.org/10.1007/s40279-026-02549-7" target="_blank" rel="noopener">Effect Size Calculation Procedures in Exercise Intervention Meta-Analyses: A Scoping Review</a>
+</div>
+<div class="pub-meta">
+Simon Nolte, Theresa Siepe, Jennifer Murphy, Oliver J. Quittmann, Daniel Memmert, Robert Rein
+<br>
+<em>Sports Medicine</em>
+</div>
+<div class="pub-actions">
+<a href="#" data-action="abstract" role="button">Abstract</a>
+<a class="external" href="https://doi.org/10.5281/zenodo.19350870" target="_blank" rel="noopener">Materials</a>
+<a class="external" href="https://doi.org/10.1007/s40279-026-02549-7" target="_blank" rel="noopener">Link</a>
+</div>
+<div class="toggle-area" data-current="">
+<button class="copy-btn">Copy</button>
+<span class="copy-toast">Copied!</span>
+<div class="panel-label">—</div>
+<div class="content"></div>
+</div>
+<div style="display:none;">
+<div class="payload-abstract">Background: Meta-analyses require the calculation of effect sizes for all included studies. The most common experimental design in exercise intervention studies is the pre-post control design. A number of different approaches exist for calculating effect sizes for this design, and it is currently unknown which calculation methods are actually used in the published exercise science literature and how this might impact results. Methods: We extracted all meta-analyses (N = 101) published in six journals over a 2-year period where the primary studies used a pre-post control design. We recalculated randomly selected primary study effect sizes in each meta-analysis to determine the calculation methods used and compare them to the reported methods. An example case was used to illustrate the impact of using different calculation methods on meta-analysis outcomes. Results: We identified a total of 50 unique combinations of calculation methods among the n = 91 meta-analyses for which we could determine the calculation procedure. Most researchers used change score-based standardized mean differences. These required the imputation of a pre-post correlation, for which most authors used fixed benchmarks instead of evidence-based or previously reported values. Reporting was often incomplete and we identified major issues in the calculation of at least 27 articles. We demonstrate that different calculation methods can yield different meta-analysis outcomes. Conclusions: Effect size calculation procedures vary widely, which can affect meta-analysis outcomes and mislead their interpretation. A considerable number of published meta-analytical findings in exercise science may differ when other reasonable or corrected calculation methods are used. We provide recommendations on how to choose an appropriate effect size method for the pre-post control design. We encourage researchers to transparently report and justify the procedures used and perform sensitivity analyses when performing meta-analyses.
+</div>
+</div>
+</div>
+<div class="pub-card" data-key="Nolte2026a" data-first-author="true">
 <div class="pub-title">Computational Reproducibility in Sports Science: A Registered Report Reanalysing Private Raw Data</div>
 <div class="pub-meta">
 Simon Nolte, Jennifer Murphy, Cristian Mesquida, Daniel Memmert, Robert Rein
@@ -242,7 +297,30 @@ Simon Nolte, Jennifer Murphy, Cristian Mesquida, Daniel Memmert, Robert Rein
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Rein2026">
+<div class="pub-card" data-key="Nolte2026c" data-first-author="true">
+<div class="pub-title">Data and Code Availability in Sports Science: A Registered Report</div>
+<div class="pub-meta">
+Simon Nolte, Daniel Memmert, Robert Rein
+<br>
+<em>Peer Community In Registered Reports (Registered Report Stage 1 accepted)</em>
+</div>
+<div class="pub-actions">
+<a href="#" data-action="abstract" role="button">Abstract</a>
+<a class="external" href="https://doi.org/10.17605/OSF.IO/DQKA6" target="_blank" rel="noopener">Preprint</a>
+<a class="external" href="https://doi.org/10.5281/zenodo.22096682" target="_blank" rel="noopener">Materials</a>
+</div>
+<div class="toggle-area" data-current="">
+<button class="copy-btn">Copy</button>
+<span class="copy-toast">Copied!</span>
+<div class="panel-label">—</div>
+<div class="content"></div>
+</div>
+<div style="display:none;">
+<div class="payload-abstract">Sharing scientific raw data and analysis code facilitates cumulative scientific work and enables assessments of reproducibility and robustness. In sports science, preliminary evidence suggests that data and code availability may be low, but previous studies have been based on small cross-sectional samples. To provide a larger audit of the literature, we will document data and code sharing in all original articles published in Q1 sports science journals over the past ten years. We will calculate the percentages of articles with actual public availability of data and code and investigate whether general time trends exist. As secondary outcomes, we will determine the proportion of articles with data or code availability statements, whether shared data and code are FAIR-aligned, and the usage of analysis software reported in the articles. Data and code sharing policies of the analyzed journals will be surveyed to examine associations between policy changes and sharing rates. The findings of this study can be used to inform future data and code sharing policies in sports science.
+</div>
+</div>
+</div>
+<div class="pub-card" data-key="Rein2026" data-first-author="false">
 <div class="pub-title">
 <a href="https://doi.org/10.1007/s40279-026-02461-0" target="_blank" rel="noopener">Comment on "The Practical Value of Bayesian Inference in Describing the Epidemiology of Sports Injuries"</a>
 </div>
@@ -266,7 +344,7 @@ Robert Rein, Simon Nolte, Matthew Schofield
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Nolte2026">
+<div class="pub-card" data-key="Nolte2026" data-first-author="true">
 <div class="pub-title">
 <a href="https://doi.org/10.21105/joss.09951" target="_blank" rel="noopener">c3dr: An R Package to Read and Write C3D Motion Capture Files</a>
 </div>
@@ -291,7 +369,7 @@ Simon Nolte
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Severin2026">
+<div class="pub-card" data-key="Severin2026" data-first-author="false">
 <div class="pub-title">
 <a href="https://doi.org/10.3389/fspor.2026.1765224" target="_blank" rel="noopener">Beyond Chronological Age: Maturity Offset Is Positively Associated with Performance in Throwing-Related Tests in Youth Track and Field Throwing Athletes</a>
 </div>
@@ -319,7 +397,7 @@ Discussion: Maturity offset affects physical test outcomes in youth throwers, es
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Severin2026b">
+<div class="pub-card" data-key="Severin2026b" data-first-author="false">
 <div class="pub-title">
 <a href="https://doi.org/10.1177/17479541261476571" target="_blank" rel="noopener">Beyond the growth spurt: Maturity offset, test performance, and squad attainment in youth track and field jumpers</a>
 </div>
@@ -340,7 +418,32 @@ Jannik Severin, Simon Nolte, Thomas Abel, Marlen Schapschröer
 <div class="content"></div>
 </div>
 <div style="display:none;">
-<div class="payload-abstract">Evidence on maturity–performance associations beyond the growth spurt in youth track and field jumpers remains limited. This study aimed to 1) quantify associations between maturity offset and performance in post-age at peak height velocity jumpers and their age-related variation, and 2) compare maturity timing and performance across squad levels. Retrospective multi-site data from the German Athletics Association were analyzed (791 observations from 581 jumpers; 15.4 ± 1.1 y). Maturity offset was estimated using non-invasive Mirwald equations, and analyses were restricted to post-age at peak height velocity observations. Outcomes included sprints, jumps, power-oriented throwing and 12-min run test. Associations were analyzed using linear mixed-effects models, adjusted for chronological age and sex. Effect estimates were reported as percentage differences from performance means for cross-test comparison and practical interpretation. In a subsample, adjusted mixed models assessed squad-differences. Associations were test-specific. Forward shot throw showed the clearest effect, with improvements of 11.9% (95% CI: 9.2, 14.6) in males and 7.7% (95% CI: 5.3, 10.1) in females per additional year of maturity offset at the centered age, with effects attenuating with age. Sprint and countermovement jump outcomes showed effects close to zero. Endurance and reactive/technical tests showed complex patterns with wide confidence intervals. Estimated maturity timing was 0.18 years (95% CI: 0.03, 0.33) earlier in higher squads, which outperformed lower squads in reactive jumps and selected sprint splits. These findings support maturity-informed, discipline-specific interpretation of test batteries in post-age at peak height velocity jumpers and the value of longitudinal monitoring for equitable talent development.</div>
+<div class="payload-abstract">Evidence on maturity–performance associations beyond the growth spurt in youth track and field jumpers remains limited. This study aimed to 1) quantify associations between maturity offset and performance in post-age at peak height velocity jumpers and their age-related variation, and 2) compare maturity timing and performance across squad levels. Retrospective multi-site data from the German Athletics Association were analyzed (791 observations from 581 jumpers; 15.4 ± 1.1 y). Maturity offset was estimated using non-invasive Mirwald equations, and analyses were restricted to post-age at peak height velocity observations. Outcomes included sprints, jumps, power-oriented throwing and 12-min run test. Associations were analyzed using linear mixed-effects models, adjusted for chronological age and sex. Effect estimates were reported as percentage differences from performance means for cross-test comparison and practical interpretation. In a subsample, adjusted mixed models assessed squad-differences. Associations were test-specific. Forward shot throw showed the clearest effect, with improvements of 11.9% (95% CI: 9.2, 14.6) in males and 7.7% (95% CI: 5.3, 10.1) in females per additional year of maturity offset at the centered age, with effects attenuating with age. Sprint and countermovement jump outcomes showed effects close to zero. Endurance and reactive/technical tests showed complex patterns with wide confidence intervals. Estimated maturity timing was 0.18 years (95% CI: 0.03, 0.33) earlier in higher squads, which outperformed lower squads in reactive jumps and selected sprint splits. These findings support maturity-informed, discipline-specific interpretation of test batteries in post-age at peak height velocity jumpers and the value of longitudinal monitoring for equitable talent development.
+</div>
+</div>
+</div>
+<div class="pub-card" data-key="Quittmann2026" data-first-author="false">
+<div class="pub-title">
+<a href="https://doi.org/10.3389/fphys.2026.1912310" target="_blank" rel="noopener">Sampling matters: the interplay of physiological parameters and performance over 1, 2 and 3 km in well-trained male endurance runners and sprinters</a>
+</div>
+<div class="pub-meta">
+Yannick M. Sondermann, Oliver J. Quittmann, Simon Nolte, Marco Fuchs, Gabriel Gehlert, Tina Foitschik, Thomas Abel
+<br>
+<em>Frontiers in Physiology</em>
+</div>
+<div class="pub-actions">
+<a href="#" data-action="abstract" role="button">Abstract</a>
+<a class="external" href="https://github.com/yannickmaxschwarz/SimProRun" target="_blank" rel="noopener">Materials</a>
+<a class="external" href="https://doi.org/10.3389/fphys.2026.1912310" target="_blank" rel="noopener">Link</a>
+</div>
+<div class="toggle-area" data-current="">
+<button class="copy-btn">Copy</button>
+<span class="copy-toast">Copied!</span>
+<div class="panel-label">—</div>
+<div class="content"></div>
+</div>
+<div style="display:none;">
+<div class="payload-abstract">Aim: To examine characteristics associated with running performance in heterogeneous and endurance-only samples of well-trained male runners. Methods: Twenty well-trained (V̇O2max: 65.7 ± 5.5 ml·min-1·kg-1) male endurance runners (n=16) and sprinters (n=4), completed comprehensive laboratory testing and 100-m sprint as well as, 1-, 2-, and 3-km time-trials. Physiological markers included fractional utilization at maximal lactate steady-state (%V̇O2max), maximal fat oxidation rate (MFO), maximal lactate accumulation rate (ċLamax) and peak post-exercise lactate following the ramp test (LaRT). Hierarchical regression and bivariate correlations with Benjamini-Hochberg correction were used to examine performance associations and the influence of excluding sprinters. Results: Baseline models (V̇O2max + running economy) explained &lt;40% of 1000-m and &gt;60% in 2000- and 3000-m performance in the pooled sample. MFO increased explained variance by 15.4% at 2000 m and +14.81% at 3000 m, while %V̇O2max added 11.3% at 3000 m. In the pooled sample, oxidative characteristics became more strongly associated with performance as distance increased, whereas several non-oxidative characteristics were positively associated with sprint performance and negatively associated with longer-distance performance. After excluding sprinters, associations of V̇O2max and MFO with 2000- and 3000-m performance were retained, whereas associations involving ċLamax and LaRT were attenuated. ASR remained negatively associated with 3000-m performance in both samples. Conclusion: In well-trained male runners, associations between physiological characteristics and running performance depend on event distance and sample composition. Oxidative characteristics were particularly relevant to 2000- and 3000-m performance, whereas the apparent relevance of several non-oxidative characteristics partly reflected the inclusion of sprinters. These sampling-related findings require confirmation in larger, balanced cohorts.</div>
 </div>
 </div>
 </div>
@@ -348,7 +451,7 @@ Jannik Severin, Simon Nolte, Thomas Abel, Marlen Schapschröer
 <div class="year-group">
 <h2 class="year-title anchored" id="y-2025">2025</h2>
 <div>
-<div class="pub-card" data-key="Quittmann2025">
+<div class="pub-card" data-key="Quittmann2025" data-first-author="false">
 <div class="pub-title">
 <a href="https://doi.org/10.3389/fspor.2025.1581301" target="_blank" rel="noopener">Biomechanics of Elite Handcyclists Are Highly Individual—a Case Series on Kinetics, Kinematics, and Muscular Activity</a>
 </div>
@@ -381,7 +484,7 @@ Conclusion: These findings indicate that the biomechanics of handcycling propuls
 <div class="year-group">
 <h2 class="year-title anchored" id="y-2023">2023</h2>
 <div>
-<div class="pub-card" data-key="Nolte2023">
+<div class="pub-card" data-key="Nolte2023" data-first-author="true">
 <div class="pub-title">
 <a href="https://doi.org/10.1007/s40279-023-01903-3" target="_blank" rel="noopener">Data Processing Strategies to Determine Maximum Oxygen Uptake: A Systematic Scoping Review and Experimental Comparison with Guidelines for Reporting</a>
 </div>
@@ -409,7 +512,7 @@ Conclusion: We advise researchers to change their processing strategy and use mo
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Nolte2023c">
+<div class="pub-card" data-key="Nolte2023c" data-first-author="true">
 <div class="pub-title">Positioning and Power Demands During Cycling in a Sprint Triathlon World Championship</div>
 <div class="pub-meta">
 Simon Nolte, Oliver J. Quittmann
@@ -435,7 +538,7 @@ Conclusion: Positioning during cycling can influence the power demands, which ma
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Nolte2023d">
+<div class="pub-card" data-key="Nolte2023d" data-first-author="true">
 <div class="pub-title">
 <a href="https://doi.org/10.21105/joss.05089" target="_blank" rel="noopener">spiro: An R Package for Analyzing Data from Cardiopulmonary Exercise Testing</a>
 </div>
@@ -460,7 +563,7 @@ Simon Nolte
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Quittmann2023">
+<div class="pub-card" data-key="Quittmann2023" data-first-author="false">
 <div class="pub-title">
 <a href="https://doi.org/10.1055/a-1958-3876" target="_blank" rel="noopener">Is Maximal Lactate Accumulation Rate Promising for Improving 5000-m Prediction in Running?</a>
 </div>
@@ -489,7 +592,7 @@ Oliver J. Quittmann, Tina Foitschik, Ramin Vafa, Finn Jannis Freitag, Nordin Spa
 <div class="year-group">
 <h2 class="year-title anchored" id="y-2022">2022</h2>
 <div>
-<div class="pub-card" data-key="Nolte2022">
+<div class="pub-card" data-key="Nolte2022" data-first-author="true">
 <div class="pub-title">The Mathematical Modeling of Lactate Curves from Graded Incremental Exercise Tests</div>
 <div class="pub-meta">
 Simon Nolte, Oliver J. Quittmann, Volker Meden
@@ -515,7 +618,7 @@ Conclusion: The performance indicators, naturally appearing in our modeling, sho
 </div>
 </div>
 </div>
-<div class="pub-card" data-key="Nolte2022c">
+<div class="pub-card" data-key="Nolte2022c" data-first-author="true">
 <div class="pub-title">Simulation of Steady-State Energy Metabolism in Cycling and Running</div>
 <div class="pub-meta">
 Simon Nolte, Oliver J. Quittmann, Volker Meden
@@ -538,6 +641,7 @@ Simon Nolte, Oliver J. Quittmann, Volker Meden
 Methods: We rewrote the mathematical equations in the steady state and tested them on a data set of N = 160 individuals derived from five studies in cycling and running.
 Results: The rewritten equations reveal a unique relationship between the ratio of the maximum oxygen uptake and the lactate accumulation rate, and the fractional utilization of oxygen uptake at the maximum lactate steady-state. Experimental data for running and cycling do not provide evidence that this relation holds.
 Conclusion: Given the current protocols to measure the maximum lactate accumulation rate, the model predictions cannot be considered as quantitative. Its use in individualized performance diagnostics is thus scientifically questionable. Additional model layers and/or more precise methods of measurement may improve the agreement between the model predictions and the data, but require experimental validation.
+</div>
 </div>
 </div>
 </div>
@@ -601,13 +705,14 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -627,7 +732,8 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -636,8 +742,69 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -651,6 +818,7 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -813,44 +981,54 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -948,6 +1126,9 @@ Conclusion: Given the current protocols to measure the maximum lactate accumulat
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

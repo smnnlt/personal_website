@@ -1,6 +1,18 @@
+- id: Nolte2026b
+  title: "Effect Size Calculation Procedures in Exercise Intervention Meta-Analyses: A Scoping Review"
+  authors: "Simon Nolte, Theresa Siepe, Jennifer Murphy, Oliver J. Quittmann, Daniel Memmert, Robert Rein"
+  first_author: true
+  year: 2026
+  venue: "Sports Medicine"
+  link: "https://doi.org/10.1007/s40279-026-02549-7"
+  materials: "https://doi.org/10.5281/zenodo.19350870"
+  abstract: |
+    Background: Meta-analyses require the calculation of effect sizes for all included studies. The most common experimental design in exercise intervention studies is the pre-post control design. A number of different approaches exist for calculating effect sizes for this design, and it is currently unknown which calculation methods are actually used in the published exercise science literature and how this might impact results. Methods: We extracted all meta-analyses (N = 101) published in six journals over a 2-year period where the primary studies used a pre-post control design. We recalculated randomly selected primary study effect sizes in each meta-analysis to determine the calculation methods used and compare them to the reported methods. An example case was used to illustrate the impact of using different calculation methods on meta-analysis outcomes. Results: We identified a total of 50 unique combinations of calculation methods among the n = 91 meta-analyses for which we could determine the calculation procedure. Most researchers used change score-based standardized mean differences. These required the imputation of a pre-post correlation, for which most authors used fixed benchmarks instead of evidence-based or previously reported values. Reporting was often incomplete and we identified major issues in the calculation of at least 27 articles. We demonstrate that different calculation methods can yield different meta-analysis outcomes. Conclusions: Effect size calculation procedures vary widely, which can affect meta-analysis outcomes and mislead their interpretation. A considerable number of published meta-analytical findings in exercise science may differ when other reasonable or corrected calculation methods are used. We provide recommendations on how to choose an appropriate effect size method for the pre-post control design. We encourage researchers to transparently report and justify the procedures used and perform sensitivity analyses when performing meta-analyses.
+
 - id: Nolte2026a
   title: "Computational Reproducibility in Sports Science: A Registered Report Reanalysing Private Raw Data"
   authors: "Simon Nolte, Jennifer Murphy, Cristian Mesquida, Daniel Memmert, Robert Rein"
+  first_author: true
   year: 2026
   venue: "Journal of Sports Sciences (Registered Report Stage 1 accepted)"
   preprint: "https://doi.org/10.17605/OSF.IO/VCWP8"
@@ -8,9 +20,21 @@
   abstract: |
     Computational reproducibility, the ability to obtain the same numerical results as an article when analysing the same data with the same methods, is a cornerstone of trustworthy science. Recent findings from sports science suggest that many findings cannot be replicated when collecting new data, but it remains unclear whether sports science findings are reproducible when using the same data. Investigating the reproducibility of sport science studies requires access to the original raw data, but relying only on published data may yield a distorted sample and thus biased estimate of reproducibility. This project aims to estimate the rate of computational reproducibility in sports science and to identify barriers to reproducibility. We will collaborate with the Journal of Sports Sciences to ask authors of accepted articles to confidentially share their raw data. We will reanalyse the primary statistical claims of 50 articles published in the journal and rate their reproducibility in terms of correctness (numerical agreement) and vagueness (ambiguity of methods). Using a logistic multilevel model, this will give us an estimate of the rate of computational reproducibility of primary statistical claims. We will classify barriers to reproducibility and develop recommendations for researchers and editors to improve the reproducibility of published articles. 
 
+- id: Nolte2026c
+  title: "Data and Code Availability in Sports Science: A Registered Report"
+  authors: "Simon Nolte, Daniel Memmert, Robert Rein"
+  first_author: true
+  year: 2026
+  venue: "Peer Community In Registered Reports (Registered Report Stage 1 accepted)"
+  preprint: "https://doi.org/10.17605/OSF.IO/DQKA6"
+  materials: "https://doi.org/10.5281/zenodo.22096682"
+  abstract: |
+    Sharing scientific raw data and analysis code facilitates cumulative scientific work and enables assessments of reproducibility and robustness. In sports science, preliminary evidence suggests that data and code availability may be low, but previous studies have been based on small cross-sectional samples. To provide a larger audit of the literature, we will document data and code sharing in all original articles published in Q1 sports science journals over the past ten years. We will calculate the percentages of articles with actual public availability of data and code and investigate whether general time trends exist. As secondary outcomes, we will determine the proportion of articles with data or code availability statements, whether shared data and code are FAIR-aligned, and the usage of analysis software reported in the articles. Data and code sharing policies of the analyzed journals will be surveyed to examine associations between policy changes and sharing rates. The findings of this study can be used to inform future data and code sharing policies in sports science.
+
 - id: Rein2026
   title: 'Comment on "The Practical Value of Bayesian Inference in Describing the Epidemiology of Sports Injuries"'
   authors: "Robert Rein, Simon Nolte, Matthew Schofield"
+  first_author: false
   year: 2026
   venue: "Sports Medicine"
   link: "https://doi.org/10.1007/s40279-026-02461-0"
@@ -20,6 +44,7 @@
 - id: Nolte2022
   title: "The Mathematical Modeling of Lactate Curves from Graded Incremental Exercise Tests"
   authors: "Simon Nolte, Oliver J. Quittmann, Volker Meden"
+  first_author: true
   year: 2022
   venue: "SportRxiv"
   preprint: "https://doi.org/10.51224/SRXIV.136"
@@ -33,6 +58,7 @@
 - id: Nolte2022c
   title: "Simulation of Steady-State Energy Metabolism in Cycling and Running"
   authors: "Simon Nolte, Oliver J. Quittmann, Volker Meden"
+  first_author: true
   year: 2022
   venue: "SportRxiv"
   preprint: "https://doi.org/10.51224/SRXIV.110"
@@ -46,6 +72,7 @@
 - id: Nolte2023
   title: "Data Processing Strategies to Determine Maximum Oxygen Uptake: A Systematic Scoping Review and Experimental Comparison with Guidelines for Reporting"
   authors: "Simon Nolte, Robert Rein, Oliver J. Quittmann"
+  first_author: true
   year: 2023
   venue: "Sports Medicine"
   link: "https://doi.org/10.1007/s40279-023-01903-3"
@@ -59,6 +86,7 @@
 - id: Nolte2023c
   title: "Positioning and Power Demands During Cycling in a Sprint Triathlon World Championship"
   authors: "Simon Nolte, Oliver J. Quittmann"
+  first_author: true
   year: 2023
   venue: "SportRxiv"
   preprint: "https://doi.org/10.51224/SRXIV.317"
@@ -72,6 +100,7 @@
 - id: Nolte2023d
   title: "spiro: An R Package for Analyzing Data from Cardiopulmonary Exercise Testing"
   authors: "Simon Nolte"
+  first_author: true
   year: 2023
   venue: "Journal of Open Source Software"
   link: "https://doi.org/10.21105/joss.05089"
@@ -82,6 +111,7 @@
 - id: Nolte2026
   title: "c3dr: An R Package to Read and Write C3D Motion Capture Files"
   authors: "Simon Nolte"
+  first_author: true
   year: 2026
   venue: "Journal of Open Source Software"
   link: "https://doi.org/10.21105/joss.09951"
@@ -92,6 +122,7 @@
 - id: Quittmann2023
   title: "Is Maximal Lactate Accumulation Rate Promising for Improving 5000-m Prediction in Running?"
   authors: "Oliver J. Quittmann, Tina Foitschik, Ramin Vafa, Finn Jannis Freitag, Nordin Sparmann, Simon Nolte, Thomas Abel"
+  first_author: false
   year: 2023
   venue: "International Journal of Sports Medicine"
   link: "https://doi.org/10.1055/a-1958-3876"
@@ -101,6 +132,7 @@
 - id: Quittmann2025
   title: "Biomechanics of Elite Handcyclists Are Highly Individual—a Case Series on Kinetics, Kinematics, and Muscular Activity"
   authors: "Oliver J. Quittmann, Carola Birk, Fabian Göll, Simon Nolte, Thomas Abel"
+  first_author: false
   year: 2025
   venue: "Frontiers in Sports and Active Living"
   link: "https://doi.org/10.3389/fspor.2025.1581301"
@@ -114,6 +146,7 @@
 - id: Severin2026
   title: "Beyond Chronological Age: Maturity Offset Is Positively Associated with Performance in Throwing-Related Tests in Youth Track and Field Throwing Athletes"
   authors: "Jannik Severin, Simon Nolte, Thomas Abel, Marlen Schapschröer"
+  first_author: false
   year: 2026
   venue: "Frontiers in Sports and Active Living"
   link: "https://doi.org/10.3389/fspor.2026.1765224"
@@ -127,9 +160,21 @@
 - id: Severin2026b
   title: "Beyond the growth spurt: Maturity offset, test performance, and squad attainment in youth track and field jumpers"
   authors: "Jannik Severin, Simon Nolte, Thomas Abel, Marlen Schapschröer"
+  first_author: false
   year: 2026
   venue: "International Journal of Sports Science & Coaching"
   link: "https://doi.org/10.1177/17479541261476571"
   materials: "https://doi.org/10.5281/zenodo.18886568"
   abstract: |
     Evidence on maturity–performance associations beyond the growth spurt in youth track and field jumpers remains limited. This study aimed to 1) quantify associations between maturity offset and performance in post-age at peak height velocity jumpers and their age-related variation, and 2) compare maturity timing and performance across squad levels. Retrospective multi-site data from the German Athletics Association were analyzed (791 observations from 581 jumpers; 15.4 ± 1.1 y). Maturity offset was estimated using non-invasive Mirwald equations, and analyses were restricted to post-age at peak height velocity observations. Outcomes included sprints, jumps, power-oriented throwing and 12-min run test. Associations were analyzed using linear mixed-effects models, adjusted for chronological age and sex. Effect estimates were reported as percentage differences from performance means for cross-test comparison and practical interpretation. In a subsample, adjusted mixed models assessed squad-differences. Associations were test-specific. Forward shot throw showed the clearest effect, with improvements of 11.9% (95% CI: 9.2, 14.6) in males and 7.7% (95% CI: 5.3, 10.1) in females per additional year of maturity offset at the centered age, with effects attenuating with age. Sprint and countermovement jump outcomes showed effects close to zero. Endurance and reactive/technical tests showed complex patterns with wide confidence intervals. Estimated maturity timing was 0.18 years (95% CI: 0.03, 0.33) earlier in higher squads, which outperformed lower squads in reactive jumps and selected sprint splits. These findings support maturity-informed, discipline-specific interpretation of test batteries in post-age at peak height velocity jumpers and the value of longitudinal monitoring for equitable talent development.
+
+- id: Quittmann2026
+  title: "Sampling matters: the interplay of physiological parameters and performance over 1, 2 and 3 km in well-trained male endurance runners and sprinters"
+  authors: "Yannick M. Sondermann, Oliver J. Quittmann, Simon Nolte, Marco Fuchs, Gabriel Gehlert, Tina Foitschik, Thomas Abel"
+  first_author: false
+  year: 2026
+  venue: "Frontiers in Physiology"
+  link: "https://doi.org/10.3389/fphys.2026.1912310"
+  materials: "https://github.com/yannickmaxschwarz/SimProRun"
+  abstract: |
+    Aim: To examine characteristics associated with running performance in heterogeneous and endurance-only samples of well-trained male runners. Methods: Twenty well-trained (V̇O2max: 65.7 ± 5.5 ml·min-1·kg-1) male endurance runners (n=16) and sprinters (n=4), completed comprehensive laboratory testing and 100-m sprint as well as, 1-, 2-, and 3-km time-trials. Physiological markers included fractional utilization at maximal lactate steady-state (%V̇O2max), maximal fat oxidation rate (MFO), maximal lactate accumulation rate (ċLamax) and peak post-exercise lactate following the ramp test (LaRT). Hierarchical regression and bivariate correlations with Benjamini-Hochberg correction were used to examine performance associations and the influence of excluding sprinters. Results: Baseline models (V̇O2max + running economy) explained <40% of 1000-m and >60% in 2000- and 3000-m performance in the pooled sample. MFO increased explained variance by 15.4% at 2000 m and +14.81% at 3000 m, while %V̇O2max added 11.3% at 3000 m. In the pooled sample, oxidative characteristics became more strongly associated with performance as distance increased, whereas several non-oxidative characteristics were positively associated with sprint performance and negatively associated with longer-distance performance. After excluding sprinters, associations of V̇O2max and MFO with 2000- and 3000-m performance were retained, whereas associations involving ċLamax and LaRT were attenuated. ASR remained negatively associated with 3000-m performance in both samples. Conclusion: In well-trained male runners, associations between physiological characteristics and running performance depend on event distance and sample composition. Oxidative characteristics were particularly relevant to 2000- and 3000-m performance, whereas the apparent relevance of several non-oxidative characteristics partly reflected the inclusion of sprinters. These sampling-related findings require confirmation in larger, balanced cohorts.
